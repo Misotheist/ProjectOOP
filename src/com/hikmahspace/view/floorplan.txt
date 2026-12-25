@@ -1,0 +1,163 @@
+# Perpustakaan Laman Hikmah (Main Campus), Levels 2-4. Schematic layout drawn from the 2026/2027 guidebook facility lists.
+# Coordinates are in a 1280 x 905 sheet (same space as rooms.polygon_coords).
+# level|slab|x,y;...   level|shape|ZONE_OR_AREA|x,y;...   level|stairs|x,y;... (4 corners)   level|icon|TOILET/LIFT/PRAYER/ENTRANCE|x|y
+# level|name|AREA|centreX|centreY|width|Malay|English   (label printed on a non-bookable area)
+# level|legend|ZONE|x|y|columnWidth|column2X|itemsInColumn1   followed by   level|item|ZONE|number|Malay name|English name
+2|slab|360,262;380,242;960,242;980,262;980,850;720,850;720,868;620,868;620,850;360,850;360,262
+2|shape|CORE|630,478;710,478;710,522;630,522
+2|shape|CORE|630,582;668,582;668,640;630,640
+2|shape|CORE|672,582;710,582;710,640;672,640
+2|shape|A|372,262;500,262;500,368;372,368
+2|shape|A|504,262;608,262;608,368;504,368
+2|shape|A|372,374;488,374;488,440;372,440
+2|shape|A|492,374;608,374;608,440;492,440
+2|shape|B|732,262;778,262;778,320;732,320
+2|shape|B|780,262;825,262;825,320;780,320
+2|shape|B|827,262;873,262;873,320;827,320
+2|shape|B|875,262;920,262;920,320;875,320
+2|shape|B|922,262;968,262;968,320;922,320
+2|shape|B|732,380;778,380;778,438;732,438
+2|shape|B|780,380;825,380;825,438;780,438
+2|shape|B|827,380;873,380;873,438;827,438
+2|shape|B|875,380;920,380;920,438;875,438
+2|shape|B|922,380;968,380;968,438;922,438
+2|shape|READ|732,326;968,326;968,372;732,372
+2|shape|READ|372,452;608,452;608,544;372,544
+2|shape|SVC|372,550;488,550;488,648;372,648
+2|shape|SVC|492,550;608,550;608,648;492,648
+2|shape|LEI|732,452;968,452;968,544;732,544
+2|shape|LEI|732,550;848,550;848,648;732,648
+2|shape|CORE|852,550;968,550;968,648;852,648
+2|shape|READ|372,660;608,660;608,848;372,848
+2|shape|LEI|732,660;968,660;968,748;732,748
+2|shape|GAL|732,754;848,754;848,848;732,848
+2|shape|GAL|852,754;968,754;968,848;852,848
+2|shape|SVC|626,662;714,662;714,760;626,760
+2|shape|SVC|626,766;714,766;714,830;626,830
+2|stairs|632,532;708,532;708,572;632,572
+2|stairs|627,256;657,256;657,296;627,296
+2|stairs|683,256;713,256;713,296;683,296
+2|icon|LIFT|670|500
+2|icon|TOILET|649|611
+2|icon|TOILET|691|611
+2|icon|PRAYER|910|572
+2|icon|ENTRANCE|670|858
+2|name|READ|850|349|236|Karel Terbuka|Open Carrel
+2|name|READ|490|498|236|Zon ICT|ICT Zone
+2|name|SVC|430|599|116|Ruang Cetak & Imbas|Printing & Scanning
+2|name|SVC|550|599|116|Sudut SIR|SIR Corner
+2|name|LEI|850|498|236|OCBC Al-Amin AZKA-PPZ Knowledge Lounge|
+2|name|LEI|790|599|116|Zon Permainan|Games Zone (PS4 & PS5)
+2|name|CORE|910|599|116|Surau|Prayer Room
+2|name|READ|490|754|236|Ruang Bacaan 24 Jam|24-Hour Reading Area
+2|name|LEI|850|704|236|Ruang Santai & Pameran|Leisure & Exhibition Area
+2|name|GAL|790|801|116|Galeri Canselor & Memori Korporat|Chancellor & Corporate Memory Gallery
+2|name|GAL|910|801|116|Sudut Budaya Zheng He|Zheng He Cultural Corner
+2|name|SVC|670|711|88|Kaunter Sirkulasi|Circulation Counter
+2|name|SVC|670|798|88|OPAC & Semak Sendiri|OPAC & Self-Check
+2|legend|A|40|232|260|0|0
+2|item|A|1|Bilik Latihan|Training Room
+2|item|A|2|Bilik Pintar|Smart Room
+2|item|A|3|Bilik Pascasiswazah 1|Postgraduate Room 1
+2|item|A|4|Bilik Pascasiswazah 2|Postgraduate Room 2
+2|legend|B|1002|232|238|0|0
+2|item|B|1-10|Bilik Karel|Carrel Rooms
+3|slab|360,262;380,242;960,242;980,262;980,850;720,850;720,868;620,868;620,850;360,850;360,262
+3|shape|CORE|630,478;710,478;710,522;630,522
+3|shape|CORE|630,582;668,582;668,640;630,640
+3|shape|CORE|672,582;710,582;710,640;672,640
+3|shape|A|372,262;608,262;608,404;372,404
+3|shape|READ|372,410;608,410;608,440;372,440
+3|shape|B|732,262;778,262;778,320;732,320
+3|shape|B|780,262;825,262;825,320;780,320
+3|shape|B|827,262;873,262;873,320;827,320
+3|shape|B|875,262;920,262;920,320;875,320
+3|shape|B|922,262;968,262;968,320;922,320
+3|shape|B|732,380;778,380;778,438;732,438
+3|shape|B|780,380;825,380;825,438;780,438
+3|shape|B|827,380;873,380;873,438;827,438
+3|shape|B|875,380;920,380;920,438;875,438
+3|shape|B|922,380;968,380;968,438;922,438
+3|shape|C|372,662;449,662;449,752;372,752
+3|shape|C|451,662;528,662;528,752;451,752
+3|shape|C|530,662;607,662;607,752;530,752
+3|shape|C|372,758;449,758;449,848;372,848
+3|shape|C|451,758;528,758;528,848;451,848
+3|shape|C|530,758;607,758;607,848;530,848
+3|shape|COL|372,452;608,452;608,648;372,648
+3|shape|COL|732,452;968,452;968,544;732,544
+3|shape|READ|732,550;968,550;968,648;732,648
+3|shape|LEI|732,660;968,660;968,848;732,848
+3|shape|SVC|626,662;714,662;714,730;626,730
+3|stairs|632,532;708,532;708,572;632,572
+3|stairs|627,256;657,256;657,296;627,296
+3|stairs|683,256;713,256;713,296;683,296
+3|icon|LIFT|670|500
+3|icon|TOILET|649|611
+3|icon|TOILET|691|611
+3|name|READ|490|425|236|Sudut Al-Quran|Quran Corner
+3|name|COL|490|550|236|Koleksi Rak Terbuka (A-S)|Open Shelf Collection (A-S)
+3|name|COL|850|498|236|Koleksi Rujukan (A-S)|Reference Collection (A-S)
+3|name|READ|850|599|236|Karel Terbuka|Open Carrel
+3|name|LEI|850|754|236|Ruang Santai|Leisure Area
+3|name|SVC|670|696|88|OPAC|
+3|legend|A|40|232|260|0|0
+3|item|A|1|Bilik Tayangan|Viewing Room
+3|legend|B|1002|232|238|0|0
+3|item|B|1-10|Bilik Karel|Carrel Rooms
+3|legend|C|40|560|260|0|0
+3|item|C|1-6|Bilik Perbincangan|Discussion Rooms
+4|slab|360,262;380,242;960,242;980,262;980,850;720,850;720,868;620,868;620,850;360,850;360,262
+4|shape|CORE|630,478;710,478;710,522;630,522
+4|shape|CORE|630,582;668,582;668,640;630,640
+4|shape|CORE|672,582;710,582;710,640;672,640
+4|shape|A|372,262;488,262;488,380;372,380
+4|shape|A|492,262;608,262;608,380;492,380
+4|shape|READ|372,386;608,386;608,440;372,440
+4|shape|B|732,262;778,262;778,320;732,320
+4|shape|B|780,262;825,262;825,320;780,320
+4|shape|B|827,262;873,262;873,320;827,320
+4|shape|B|875,262;920,262;920,320;875,320
+4|shape|B|922,262;968,262;968,320;922,320
+4|shape|B|732,380;778,380;778,438;732,438
+4|shape|B|780,380;825,380;825,438;780,438
+4|shape|B|827,380;873,380;873,438;827,438
+4|shape|B|875,380;920,380;920,438;875,438
+4|shape|B|922,380;968,380;968,438;922,438
+4|shape|C|372,662;449,662;449,752;372,752
+4|shape|C|451,662;528,662;528,752;451,752
+4|shape|C|530,662;607,662;607,752;530,752
+4|shape|C|372,758;449,758;449,848;372,848
+4|shape|C|451,758;528,758;528,848;451,848
+4|shape|C|530,758;607,758;607,848;530,848
+4|shape|D|732,660;968,660;968,766;732,766
+4|shape|D|732,772;808,772;808,848;732,848
+4|shape|D|812,772;888,772;888,848;812,848
+4|shape|D|892,772;968,772;968,848;892,848
+4|shape|COL|372,452;608,452;608,648;372,648
+4|shape|COL|732,452;968,452;968,544;732,544
+4|shape|LEI|732,550;968,550;968,648;732,648
+4|shape|SVC|626,662;714,662;714,730;626,730
+4|stairs|632,532;708,532;708,572;632,572
+4|stairs|627,256;657,256;657,296;627,296
+4|stairs|683,256;713,256;713,296;683,296
+4|icon|LIFT|670|500
+4|icon|TOILET|649|611
+4|icon|TOILET|691|611
+4|name|READ|490|413|236|Karel Terbuka|Open Carrel
+4|name|COL|490|550|236|Koleksi Rak Terbuka (T-Z)|Open Shelf Collection (T-Z)
+4|name|COL|850|498|236|Koleksi Rujukan (T-Z)|Reference Collection (T-Z)
+4|name|LEI|850|599|236|Ruang Santai|Leisure Area
+4|name|SVC|670|696|88|OPAC|
+4|legend|A|40|232|260|0|0
+4|item|A|1|Bilik Seminar 1|Seminar Room 1
+4|item|A|2|Bilik Seminar 2|Seminar Room 2
+4|legend|B|1002|232|238|0|0
+4|item|B|1-10|Bilik Karel|Carrel Rooms
+4|legend|C|40|560|260|0|0
+4|item|C|1-6|Bilik Perbincangan|Discussion Rooms
+4|legend|D|1002|560|238|0|0
+4|item|D|1|Bilik Tayangan 2|Viewing Room 2
+4|item|D|2|Bilik Mesyuarat Eksekutif|Executive Meeting Room
+4|item|D|3|Bilik Mesyuarat Utama|Main Meeting Room
+4|item|D|4|Bilik Mesyuarat 2|Meeting Room 2
