@@ -83,9 +83,9 @@ The app connects to XAMPP's default MySQL login (user `root`, no password). If y
 ```
 src/com/hikmahspace
 ├── Main.java      starts the app
-├── model          data, database access (DAO classes) and business rules
+├── model          data, database access, rules
 ├── view           Swing screens
-├── controller     connects the screens to the model and checks user input
+├── controller     links screens to the model
 └── util           database connection and PDF generation
 sql/               database schema and sample data
 lib/               third-party libraries
@@ -96,11 +96,11 @@ Good places to start reading: [BookingController.java](src/com/hikmahspace/contr
 
 ## Database
 
-```mermaid
-erDiagram
-    users ||--o{ bookings : makes
-    rooms ||--o{ bookings : "is booked in"
-    rooms ||--o{ equipment : contains
-```
+| Table | What it stores | Linked to |
+|---|---|---|
+| `users` | Students, lecturers and admins | |
+| `rooms` | 53 bookable library rooms | |
+| `equipment` | Equipment in each room and its condition | `rooms` |
+| `bookings` | Who booked which room, and when | `users`, `rooms` |
 
 Every table has an `is_deleted` column for soft delete. The columns, class design and full booking rules are in the [design notes](docs/DESIGN.md).
